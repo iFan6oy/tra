@@ -2,12 +2,12 @@
 
 B2B SaaS for managing travel requests, approvals, and reimbursements. A modern,
 multi-tenant rebuild of an enterprise Power Platform system I architected and ran in
-production for a 92-school district serving 7,200 staff.
+production for a 50,000-student public school district.
 
 ## Why it exists
 
 Most reimbursement flows are spreadsheets and approval emails held together by hope.
-I spent three years building the real thing inside a large public-sector org:
+I built the real thing as an Application Developer there (April 2024 to January 2026):
 multi-stage estimate to GL to audit to final approval, role-based visibility, and
 compliant document archival. TRA carries that hard-won workflow knowledge onto a
 current stack so any organization can run it.
